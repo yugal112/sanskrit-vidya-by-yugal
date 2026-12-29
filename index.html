@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Sanskrit Vidya by Yugal</title>
+    <!-- Bootstrap and our own CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Website name and centered navigation -->
+    <header class="text-center">
+        <a class="brand" href="index.html">
+            <img src="images/lotus.svg" width="47" alt="">
+            Sanskrit Vidya <em>by Yugal</em>
+        </a>
+        <nav class="d-flex justify-content-center flex-wrap">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="index.html#courses">Courses</a>
+            <a href="registration.html">Registration</a>
+            <a href="shlokas.html">Shlokas</a>
+            <a href="about.html">About Us</a>
+            <a href="about.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+    <!-- Nature photograph -->
+    <section class="hero">
+        <div class="container">
+            <h1>Learn Sanskrit Online</h1>
+            <p>From your first अक्षर to your first conversation.</p>
+            <a class="btn" href="registration.html">Register for Classes</a>
+        </div>
+    </section>
+
+    <section class="daily text-center py-4 px-3">
+        <h2>Shloka of the Day</h2>
+        <div class="verse">
+            <p lang="sa">विद्या ददाति विनयं विनयाद् याति पात्रताम्।<br>पात्रत्वाद् धनमाप्नोति धनाद् धर्मं ततः सुखम्॥</p>
+            <p>Learning brings humility and humility brings worthiness. Worthiness leads to wealth, which makes good deeds possible and brings happiness.</p>
+        </div>
+        <div class="verse" hidden>
+            <p lang="sa">उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः।<br>न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः॥</p>
+            <p>Effort accomplishes what wishes alone cannot. Deer do not walk into the mouth of a sleeping lion.</p>
+        </div>
+        <div class="verse" hidden>
+            <p lang="sa">अयं निजः परो वेति गणना लघुचेतसाम्।<br>उदारचरितानां तु वसुधैव कुटुम्बकम्॥</p>
+            <p>Small minds divide people into their own and others. For the generous of heart, the whole world is one family.</p>
+        </div>
+        <div class="verse" hidden>
+            <p lang="sa">सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः।<br>सर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत्॥</p>
+            <p>May everyone be happy and healthy. May everyone see what is good, and may no one suffer.</p>
+        </div>
+        <div class="verse" hidden>
+            <p lang="sa">क्षणशः कणशश्चैव विद्यामर्थं च साधयेत्।<br>क्षणत्यागे कुतो विद्या कणत्यागे कुतो धनम्॥</p>
+            <p>Build knowledge moment by moment and wealth grain by grain. How can we gain knowledge if we waste moments, or wealth if we waste grains?</p>
+        </div>
+        <a href="shlokas.html">Read all shlokas &rarr;</a>
+    </section>
+
+    <!-- Show one verse each day -->
+    <script>
+        const verses = document.querySelectorAll(".verse");
+        const today = new Date();
+        const day = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()) / 86400000;
+        verses[0].hidden = true;
+        verses[day % verses.length].hidden = false;
+    </script>
+
+    <!-- Three columns on desktop, one on mobile -->
+    <section id="courses" class="container py-5">
+        <h2 class="text-center">Course Structure</h2>
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card h-100 p-4">
+                    <small>Course 01</small>
+                    <h3>Sanskrit Foundations</h3>
+                    <ol>
+                        <li>Vowels and consonants</li>
+                        <li>Pronunciation and vowel signs</li>
+                        <li>Reading words like कमलम्</li>
+                    </ol>
+                    <a href="registration.html" class="mt-auto">Register &rarr;</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-4">
+                    <small>Course 02</small>
+                    <h3> Sanskrit Speaking</h3>
+                    <ol>
+                        <li>Greetings and introductions</li>
+                        <li>Asking everyday questions</li>
+                        <li>Short conversations</li>
+                    </ol>
+                    <a href="registration.html" class="mt-auto">Register &rarr;</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-4">
+                    <small>Course 03</small>
+                    <h3>Grammar for Sanskrit</h3>
+                    <ol>
+                        <li>Nouns and gender</li>
+                        <li>Verb forms and tenses</li>
+                        <li>Building simple sentences</li>
+                    </ol>
+                    <a href="registration.html" class="mt-auto">Register &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="text-center p-4">
+        &copy; 2026 Sanskrit Vidya by Yugal &middot; Kathmandu, Nepal
+    </footer>
+</body>
+</html>

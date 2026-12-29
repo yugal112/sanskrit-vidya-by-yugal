@@ -1,0 +1,145 @@
+body {
+    background: #fffdf7;
+    color: #493327;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2, h3, .brand {
+    font-family: Georgia, serif;
+    color: #852f14;
+    margin-bottom: 22px;
+}
+
+a {
+    color: #993913;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Centered logo and menu */
+.brand {
+    display: block;
+    margin: 14px 0;
+    font-size: 30px;
+}
+
+.brand em {
+    font-size: 21px;
+    color: #ad501e;
+}
+
+nav {
+    gap: 32px;
+    padding: 14px;
+    border-top: 1px solid #eadbc7;
+    border-bottom: 1px solid #eadbc7;
+}
+
+nav a {
+    color: #49291c;
+}
+
+nav a:hover, nav a[aria-current] {
+    color: #b04014;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* Home banner */
+.hero {
+    background: linear-gradient(90deg, #131d26bb, transparent), url("images/himalayas.png") center / cover;
+    color: white;
+    padding: 110px 0;
+    font-size: 20px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 56px;
+}
+
+.btn {
+    background: #ad4017;
+    color: white;
+    padding: 11px 22px;
+}
+
+.btn:hover, footer {
+    background: #69290f;
+    color: white;
+}
+
+/* Shlokas and courses */
+.daily, #about {
+    background: #fff3df;
+}
+
+.daily h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.verse, article {
+    max-width: 800px;
+    margin: auto;
+}
+
+p[lang="sa"] {
+    color: #762c10;
+    line-height: 1.7;
+    font-size: 23px;
+}
+
+.card {
+    border-color: #ead5b9;
+    border-radius: 14px;
+    line-height: 1.8;
+}
+
+h3 {
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+/* Founder and forms */
+#about img {
+    width: 250px;
+    max-width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+}
+
+input, select, textarea {
+    margin-bottom: 16px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .brand {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 14px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 70px 12px;
+        font-size: 17px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    p[lang="sa"] {
+        font-size: 19px;
+    }
+}
